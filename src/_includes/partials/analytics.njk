@@ -1,26 +1,23 @@
 <script>
   window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  window.gtag = window.gtag || gtag;
 
   (function () {
-    var analyticsLoaded = false;
-    function loadAnalytics() {
-      if (analyticsLoaded) return;
-      analyticsLoaded = true;
-      window.removeEventListener('pointerdown', loadAnalytics);
-      window.removeEventListener('keydown', loadAnalytics);
+    var tagsLoaded = false;
+    function loadTagManager() {
+      if (tagsLoaded) return;
+      tagsLoaded = true;
+      window.removeEventListener('pointerdown', loadTagManager);
+      window.removeEventListener('keydown', loadTagManager);
 
-      window.gtag('js', new Date());
-      window.gtag('config', 'G-FDLH4H45N5');
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
 
       var script = document.createElement('script');
       script.async = true;
-      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-FDLH4H45N5';
+      script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MCN7XGMG';
       document.head.appendChild(script);
     }
 
-    window.addEventListener('pointerdown', loadAnalytics, { once: true, passive: true });
-    window.addEventListener('keydown', loadAnalytics, { once: true });
+    window.addEventListener('pointerdown', loadTagManager, { once: true, passive: true });
+    window.addEventListener('keydown', loadTagManager, { once: true });
   }());
 </script>
