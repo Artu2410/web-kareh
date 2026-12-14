@@ -70,6 +70,7 @@ Google Business Profile, 15/11–13/12 (los ceros del 12 y 13/12 probablemente s
 
 - Las **indicaciones son la acción dominante**: 4,4 veces más que los clics a la web. Muchos pacientes deciden directamente desde Maps.
 - Entre el 05/12 y el 11/12 las impresiones bajaron (rango diario de 4 a 17, contra 11 a 29 en la segunda mitad de noviembre). **Es una hipótesis**, no una tendencia confirmada: puede ser estacional (diciembre) o demora de datos. Conviene revisarlo en la próxima auditoría.
+- Cambios en el perfil de Google y plan de publicaciones: ver [perfil-google-plan-2026-12.md](perfil-google-plan-2026-12.md).
 - Las páginas de localidad (San Miguel, Muñiz, José C. Paz, Hurlingham, Los Polvorines) tienen contenido propio y ya reciben entradas. No se recomienda crear más.
 
 ## 6. Inteligencia artificial
