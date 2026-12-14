@@ -41,7 +41,6 @@
   {% endif %}
 </head>
 <body class="{{ bodyClass | default('page-shell') }}">
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MCN7XGMG" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   {% if bodyClass == 'page-home' or scrollProgress %}<div class="scroll-progress" aria-hidden="true"></div>{% endif %}
   <a class="skip-link" href="#contenido">Ir al contenido</a>
   {% include "header.njk" %}
