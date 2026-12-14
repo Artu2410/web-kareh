@@ -106,6 +106,18 @@
     "/blog/": [
       { "label": "Blog" }
     ],
+    "/blog/rehabilitacion-ligamento-cruzado-anterior/": [
+      { "label": "Blog", "url": "/blog/" },
+      { "label": "Ligamento cruzado anterior" }
+    ],
+    "/blog/kinesiologia-protesis-rodilla-cadera/": [
+      { "label": "Blog", "url": "/blog/" },
+      { "label": "Prótesis de rodilla o cadera" }
+    ],
+    "/blog/tendinitis-hombro-kinesiologia/": [
+      { "label": "Blog", "url": "/blog/" },
+      { "label": "Tendinitis de hombro" }
+    ],
     "/blog/dolor-lumbar-causas-cuando-consultar/": [
       { "label": "Blog", "url": "/blog/" },
       { "label": "Dolor lumbar: causas y cuándo consultar" }
