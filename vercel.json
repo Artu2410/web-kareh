@@ -2,6 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "npm run build",
   "outputDirectory": "_site",
+  "trailingSlash": true,
   "redirects": [
     {
       "source": "/servicios/tratamiento-incontinencia-urinaria",
